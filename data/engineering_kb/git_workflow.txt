@@ -1,0 +1,11 @@
+Developers should create a feature branch before starting new work.
+
+git status shows modified, staged, and untracked files.
+
+git add stages changes for the next commit.
+
+git commit records changes in local history.
+
+git pull updates the local branch with changes from the remote repository.
+
+git push sends local commits to the remote repository.

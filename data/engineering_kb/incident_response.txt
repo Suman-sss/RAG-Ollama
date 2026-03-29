@@ -1,0 +1,7 @@
+Critical production issues should be acknowledged immediately in the incident channel.
+
+The incident owner should post updates every 30 minutes until the issue is resolved.
+
+After resolution, the team should publish a short incident summary.
+
+Incidents involving customer impact should be escalated to the engineering manager and support lead.

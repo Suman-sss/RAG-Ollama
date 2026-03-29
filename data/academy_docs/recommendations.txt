@@ -1,0 +1,7 @@
+Starter Track is best for people who are new to Python and want a slow introduction.
+
+Builder Track is best for learners who know variables, loops, functions, and basic scripts but have not yet built AI applications.
+
+Retrieval Engineering Lab is best for learners who already know Python well, are comfortable with APIs, and want to build reliable document question-answering systems.
+
+If a learner knows basic Python but has no machine learning background, Builder Track is usually the best starting point.

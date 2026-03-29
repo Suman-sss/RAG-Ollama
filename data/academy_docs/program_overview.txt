@@ -1,0 +1,9 @@
+Acme AI Academy teaches people how to build practical AI applications.
+
+The academy has three tracks:
+Starter Track for complete beginners,
+Builder Track for learners who know basic Python,
+and Retrieval Engineering Lab for learners who want to specialize in RAG systems.
+
+All tracks are part time and are designed for working professionals.
+Each learner completes a capstone project at the end.

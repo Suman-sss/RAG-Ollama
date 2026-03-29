@@ -1,0 +1,9 @@
+Pull requests should include a clear summary of what changed.
+
+Pull requests should explain why the change was needed.
+
+If behavior changed, the pull request should describe how it was tested.
+
+Large pull requests should be broken into smaller reviewable parts when possible.
+
+Reviewers should focus on correctness, clarity, risk, and test coverage.

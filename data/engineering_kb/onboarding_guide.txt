@@ -1,0 +1,7 @@
+New engineers should complete environment setup during the first week.
+
+Every engineer should get repository access, development environment access, and issue tracker access on the first day.
+
+An onboarding buddy should be assigned for the first month.
+
+Security training must be completed during the first week.

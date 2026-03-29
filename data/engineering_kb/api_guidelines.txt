@@ -1,0 +1,9 @@
+GET requests should be used for retrieving data.
+
+POST requests should be used for creating resources.
+
+PUT should replace an existing resource completely.
+
+PATCH should partially update an existing resource.
+
+APIs should return structured JSON responses with clear field names.

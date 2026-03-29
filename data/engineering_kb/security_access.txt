@@ -1,0 +1,7 @@
+Multi-factor authentication must be enabled on all engineering accounts.
+
+Lost company devices must be reported within 24 hours.
+
+Sensitive internal data should not be shared through personal email.
+
+Access requests for production systems require manager approval.
